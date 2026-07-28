@@ -18,4 +18,4 @@ I work across product planning, UI implementation, web development, automation, 
 ## Contact
 
 * Website: [onlinescope.in](https://onlinescope.in)
-* Email: [itsdeepaks0@gmail.com](mailto:deepak@onlinescope.in)
+* Email: [deepak@onlinescope.in](mailto:deepak@onlinescope.in)
